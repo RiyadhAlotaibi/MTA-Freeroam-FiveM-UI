@@ -1,0 +1,29 @@
+<meta>
+    <info name="Freeroam" author="dex" />
+	<script src="s.lua" type="server" cache="false" />
+	<script src="grids.lua" type="client" cache="false" />
+	<script src="z.luac" type="client" cache="false" />
+	<file src="arfont.ttf" />
+        <file src="MyFont.ttf" />
+        <file src="MyFont1.ttf" />
+        <file src="xFont.ttf" />
+	<config src ="animations.xml" type ="client" />
+	<file src ="colorselect.png" />
+	<file src ="colorpicker/alpha.png" />
+	<script src ="colorpicker/colorpicker.lua" type ="client" />
+	<file src ="colorpicker/palette.png" />
+	<file src ="colorpicker/rainbow_gradient.png" />
+	<file src ="colorpicker/gray_gradient.png" />
+	<file src ="root.png" />
+	<file src ="Fonts/HstRh1.ttf" />
+	<file src ="Fonts/HstRh2.ttf" />
+	<file src ="Fonts/HstRh3.ttf" />
+	<file src ="Fonts/HstRh4.ttf" />
+	<file src ="Fonts/HstRh5.ttf" />
+	<file src ="Fonts/HstRh6.otf" />
+	<file src ="Fonts/HstRh7.otf" />
+	<file src ="Fonts/HstRh8.ttf" />
+	<file src ="Fonts/TEAM-ROOT.ttf" />
+	<file src ="Fonts/TEAM-ROOT1.ttf" />
+</meta>
+
