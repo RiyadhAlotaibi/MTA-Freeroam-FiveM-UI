@@ -2,7 +2,7 @@
     <info name="Freeroam" author="dex" />
 	<script src="s.lua" type="server" cache="false" />
 	<script src="grids.lua" type="client" cache="false" />
-	<script src="z.luac" type="client" cache="false" />
+	<script src="z.lua" type="client" cache="false" />
 	<file src="arfont.ttf" />
         <file src="MyFont.ttf" />
         <file src="MyFont1.ttf" />
